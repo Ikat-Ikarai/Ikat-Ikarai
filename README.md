@@ -4,15 +4,15 @@
 
 ---
 
-I'm a Junior Middle School student in China.
+I'm a student from China.
 
-Arcaea Saiko! 
+Arcaea is the BEST Game!
 
 ## Contact me
 
-- E-mail: [yjym20318@163.com](mailto:yjym20318@163.com) or [xxjingy1@outlook.com](mailto:xxjingy1@outlook.com)
+- E-mail: [yjym20318@163.com](mailto:yjym20318@163.com)
 
-- Bilibili: [@光间Teko_Ikarai](https://space.bilibili.com/1365405592/)
+- Bilibili: [@澪野-Ikarai](https://space.bilibili.com/1365405592/)
 
 ## Repositories
 
