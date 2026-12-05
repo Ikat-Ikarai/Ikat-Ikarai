@@ -16,4 +16,6 @@ Arcaea is the BEST Game!
 
 ## Repositories
 
-- Inorrow Tab
+- Arcory
+- AFF Develop Helper [To be Start]
+- Inorrow Tab [Uncompleted | Stop develop]
